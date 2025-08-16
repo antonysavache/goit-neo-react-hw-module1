@@ -1,0 +1,43 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-2px);
+}
+
+.avatar {
+  border-radius: 8px;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.status {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.online {
+  color: #4caf50;
+  background-color: #e8f5e8;
+}
+
+.offline {
+  color: #f44336;
+  background-color: #ffeaea;
+}

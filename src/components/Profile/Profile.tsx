@@ -1,0 +1,47 @@
+import styles from './Profile.module.css';
+
+interface ProfileProps {
+  name: string;
+  tag: string;
+  location: string;
+  image: string;
+  stats: {
+    followers: number;
+    views: number;
+    likes: number;
+  };
+}
+
+const Profile = ({ name, tag, location, image, stats }: ProfileProps) => {
+  return (
+    <div className={styles.profile}>
+      <div className={styles.description}>
+        <img
+          src={image}
+          alt="User avatar"
+          className={styles.avatar}
+        />
+        <p className={styles.name}>{name}</p>
+        <p className={styles.tag}>@{tag}</p>
+        <p className={styles.location}>{location}</p>
+      </div>
+
+      <ul className={styles.stats}>
+        <li className={styles.statsItem}>
+          <span className={styles.label}>Followers</span>
+          <span className={styles.quantity}>{stats.followers}</span>
+        </li>
+        <li className={styles.statsItem}>
+          <span className={styles.label}>Views</span>
+          <span className={styles.quantity}>{stats.views}</span>
+        </li>
+        <li className={styles.statsItem}>
+          <span className={styles.label}>Likes</span>
+          <span className={styles.quantity}>{stats.likes}</span>
+        </li>
+      </ul>
+    </div>
+  );
+};
+
+export default Profile;
